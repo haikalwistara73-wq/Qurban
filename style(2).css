@@ -1,0 +1,81 @@
+body{
+margin:1rem;
+font-family:sans-serif;
+line-height:1.5;
+background-color:#ccfbf1;
+padding:50px
+}
+
+p ,li{
+font-family:"supermercado one", sans-serif;
+font-weight:400;
+font-style:normal;
+font-size:14pt;
+}
+
+h1,h2,h3{
+font-family:"supermercado one", sans-serif;
+font-weight:400;
+font-style:normal;
+}
+
+h1{
+font-size:36pt;
+color:#0f766e
+}
+
+.card{
+background-color:306D29;
+padding:50px;
+margin:50px;
+border-radius:50px;
+}
+
+.container{
+padding:60px;
+}
+
+nav ol li{
+list-style-type:none;
+display:inline;
+padding:21px;
+}
+
+nav ol li a{
+text-decoration:none;
+color:black;
+}
+
+nav{
+  background-color:#fff2DB;
+  padding:10px;
+  border-style:dashed;
+  border-color:#4382DF;
+  border-width:10px;
+  border-radius:20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
